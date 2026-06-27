@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – HxH Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">HxH <span>Gallery</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="details.html">Details</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="new-character-form.html">Add Character</a></li>
+    </ul>
+  </nav>
+
+  <main class="about-page">
+
+    <div class="about-hero">
+      <h1>About This <span>Gallery</span></h1>
+      <p class="about-sub">Why Hunter x Hunter, and how this site came together.</p>
+    </div>
+
+    <div class="about-body">
+
+      <section class="about-block about-image-block">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Manga_volume_1_front_cover.jpg/220px-Manga_volume_1_front_cover.jpg"
+          alt="Hunter x Hunter Volume 1 Manga Cover"
+          class="about-img"
+          onerror="this.src='https://placehold.co/380x520/0d0d1a/e0c96e?text=HxH+Vol.1'"
+        />
+        <div class="about-text">
+          <h2>Why Hunter x Hunter?</h2>
+          <p>
+            Hunter x Hunter, created by Yoshihiro Togashi and first serialized in Weekly Shōnen Jump in 1998, stands apart from nearly every other long-running shonen manga. Where most series rely on escalating power fantasies, HxH inverts the genre — its protagonists frequently lose, its villains receive empathetic arcs, and its power system (Nen) rewards cleverness over raw strength. It is, put simply, the most thoughtfully constructed battle manga ever written.
+          </p>
+          <p>
+            This gallery was built to celebrate five characters who each represent a different dimension of that complexity: the pure-hearted optimist (Gon), the trained killer reclaiming his humanity (Killua), the beautiful chaos agent (Hisoka), the quietly fierce loyalist (Palm), and the philosophical crime boss (Chrollo). Together they cover nearly the full moral and emotional spectrum the series explores.
+          </p>
+          <h2>Design Choices</h2>
+          <p>
+            The visual direction draws directly from the world of Nen — the life-energy system at the heart of HxH combat. Each character is associated with a distinct aura color in the anime and fan community, and those colors anchor the card design: Gon's golden-green, Killua's electric blue, Hisoka's hot pink, Palm's violet, and Chrollo's blood red. The deep navy background echoes the manga's ink-heavy palette, while the gold accent in the logo and hero text nods to the Hunter license card itself.
+          </p>
+          <p>
+            Typography is kept clean and readable — the site is a reference, not a style experiment — but the aura glows on hover give it the kinetic energy the source material demands.
+          </p>
+        </div>
+      </section>
+
+      <section class="about-block about-tech">
+        <h2>How It Was Built</h2>
+        <p>
+          This is a fully static site built with plain HTML and CSS — no frameworks, no JavaScript, no build steps. The goal was to practice foundational web structure: semantic HTML, custom CSS properties, and thoughtful layout using CSS Grid and Flexbox. Every page shares a single stylesheet (<code>styles.css</code>) and the same navigation component copy-pasted across pages.
+        </p>
+        <ul class="details-list">
+          <li><strong>index.html</strong> — Character card gallery with search bar (UI only).</li>
+          <li><strong>details.html</strong> — Deep dive on Killua Zoldyck, the site's featured character.</li>
+          <li><strong>about.html</strong> — This page. Context for the theme and design decisions.</li>
+          <li><strong>new-character-form.html</strong> — A form for adding new characters (front-end only, no backend).</li>
+        </ul>
+        <p>
+          Images are sourced from Wikimedia Commons (public domain / fair use for educational/fan purposes). The site is deployed via GitHub Pages with no additional configuration needed.
+        </p>
+      </section>
+
+      <section class="about-block about-disclaimer">
+        <h2>Disclaimer</h2>
+        <p>
+          This is an unofficial fan site created for educational purposes as part of a web development course. Hunter x Hunter and all associated characters are the intellectual property of Yoshihiro Togashi and Shueisha. No copyright infringement is intended.
+        </p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>HxH Character Gallery &mdash; A fan site. Hunter x Hunter &copy; Yoshihiro Togashi.</p>
+  </footer>
+
+</body>
+</html>
