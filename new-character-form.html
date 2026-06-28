@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Add a Character – HxH Gallery</title>
+  <title>Add a Character: HunterxHunter Gallery</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="details.html">Details</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="new-character-form.html" class="active">Add Character</a></li>
+      <li><a href="new-character-form.html" class="active">Add a Character</a></li>
     </ul>
   </nav>
 
@@ -22,19 +22,19 @@
     <div class="form-header">
       <p class="details-eyebrow">Expand the Gallery</p>
       <h1>Add a <span>Character</span></h1>
-      <p class="form-sub">Fill out the fields below to submit a new character to the gallery. (Front-end prototype — submission is not yet functional.)</p>
+      <p class="form-sub">Fill out each fields below to submit a new character to the gallery.</p>
     </div>
 
     <div class="form-card">
       <form class="character-form" onsubmit="return false;">
 
         <div class="form-group">
-          <label for="char-name">Character Name <span class="required">*</span></label>
+          <label for="char-name">Name <span class="required">*</span></label>
           <input type="text" id="char-name" name="name" placeholder="e.g. Kurapika" required />
         </div>
 
         <div class="form-group">
-          <label for="char-universe">Universe / Series <span class="required">*</span></label>
+          <label for="char-universe">Universe <span class="required">*</span></label>
           <input type="text" id="char-universe" name="universe" placeholder="e.g. Hunter x Hunter" required />
         </div>
 
@@ -109,10 +109,6 @@
 
   <label for="char-image">Character Image</label>
   <input type="file" id="char-image" name="char-image" accept="image/*" />
-
-  <footer class="site-footer">
-    <p>HxH Character Gallery &mdash; A fan site. Hunter x Hunter &copy; Yoshihiro Togashi.</p>
-  </footer>
 
 </body>
 </html>
