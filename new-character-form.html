@@ -94,11 +94,6 @@
         </div>
 
         <div class="form-group">
-          <label for="char-desc">Short Description <span class="required">*</span></label>
-          <textarea id="char-desc" name="description" rows="4" placeholder="A brief summary of the character's background and personality..." required></textarea>
-        </div>
-
-        <div class="form-group">
           <label for="char-affiliation">Affiliation</label>
           <input type="text" id="char-affiliation" name="affiliation" placeholder="e.g. Hunter Association, Phantom Troupe" />
         </div>
@@ -108,14 +103,13 @@
           <a href="index.html" class="btn-cancel">Cancel</a>
         </div>
 
-        <p class="form-notice">
-          ⚠ This form is a front-end prototype. No data will be saved or sent until a backend service is connected.
-        </p>
-
       </form>
     </div>
 
   </main>
+
+  <label for="char-image">Character Image</label>
+  <input type="file" id="char-image" name="char-image" accept="image/*" />
 
   <footer class="site-footer">
     <p>HxH Character Gallery &mdash; A fan site. Hunter x Hunter &copy; Yoshihiro Togashi.</p>
